@@ -300,7 +300,7 @@ mod tests {
     };
 
     #[cfg(any(target_arch = "wasm32", not(feature = "std")))]
-    use crate::alloc::string::ToString;
+    use crate::stdlib::string::ToString;
 
     #[cfg(feature = "std")]
     #[test]
